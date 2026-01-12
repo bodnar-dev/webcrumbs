@@ -11,9 +11,9 @@
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
-    "@module-federation/nextjs-mf": "^8.1.0-canary.1",
+    "@module-federation/nextjs-mf": "^8.8.49",
     "@mui/material": "^5.14.16",
-    "next": "14.2.15",
+    "next": "14.2.33",
     "react": "^18",
     "react-dom": "^18"
   },
